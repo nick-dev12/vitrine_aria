@@ -1927,31 +1927,276 @@
       }
 
       @media (max-width: 768px) {
-        .steps-grid {
-          grid-template-columns: 1fr;
+        section,
+        .about-section,
+        .steps-section,
+        .espaces-dashboard-section,
+        .slides-carousel-section,
+        .features-section,
+        .benefits-section,
+        .contact-section,
+        footer {
+          padding-left: 10px;
+          padding-right: 10px;
         }
-        .features-grid {
-          grid-template-columns: 1fr;
+
+        section {
+          padding-top: 4rem;
+          padding-bottom: 4rem;
         }
+
+        .navbar {
+          padding: 0.85rem 10px;
+        }
+
+        .nav-container,
+        .hero-content,
+        .about-container,
+        .steps-container,
+        .espaces-dashboard-container,
+        .features-container,
+        .benefits-container,
+        .contact-container,
+        .footer-container {
+          width: 100%;
+          max-width: 100%;
+        }
+
+        .hero {
+          min-height: auto;
+          padding: 7rem 10px 3rem;
+        }
+
+        .hero-content {
+          grid-template-columns: 1fr;
+          text-align: center;
+          gap: 2rem;
+        }
+
+        .hero h1 {
+          font-size: 2.15rem;
+        }
+
+        .hero-subtitle {
+          max-width: 100%;
+          margin-left: auto;
+          margin-right: auto;
+          margin-bottom: 1.5rem;
+          font-size: 1rem;
+        }
+
+        .hero-badge {
+          justify-content: center;
+          flex-wrap: wrap;
+          padding: 0.55rem 0.9rem;
+          font-size: 0.8rem;
+        }
+
+        .hero-buttons {
+          justify-content: center;
+          flex-direction: column;
+          gap: 0.75rem;
+        }
+
+        .btn-primary,
+        .btn-secondary {
+          width: 100%;
+          justify-content: center;
+          padding: 1rem 1.2rem;
+        }
+
+        .hero-visual {
+          height: 320px;
+          order: -1;
+        }
+
+        .glass-panel {
+          padding: 1rem;
+          border-radius: 16px;
+        }
+
+        .nav-links,
+        .nav-cta {
+          display: none;
+        }
+
+        .mobile-menu-btn {
+          display: block;
+        }
+
+        .steps-grid,
+        .features-grid,
+        .benefits-grid,
         .form-grid {
           grid-template-columns: 1fr;
         }
-        .section-title {
-          font-size: 2rem;
+
+        .features-showcase,
+        .about-container,
+        .contact-container {
+          grid-template-columns: 1fr;
+          gap: 1.5rem;
         }
+
+        .feature-showcase-item {
+          grid-template-columns: 1fr;
+          gap: 1.25rem;
+          padding: 1.25rem;
+        }
+
+        .feature-showcase-item.reverse {
+          direction: ltr;
+        }
+
+        .feature-image {
+          height: 220px;
+        }
+
+        .section-header {
+          margin-bottom: 2.25rem;
+        }
+
+        .section-title,
         .about-content h2 {
-          font-size: 2rem;
+          font-size: 1.9rem;
+          line-height: 1.15;
         }
+
+        .section-subtitle {
+          font-size: 1rem;
+        }
+
+        .about-image {
+          height: 260px;
+        }
+
+        .about-feature {
+          padding: 0.95rem 1rem;
+        }
+
+        .step-card,
+        .feature-card,
+        .benefit-card {
+          padding: 1.5rem 1.2rem;
+        }
+
+        .espaces-dashboard-grid {
+          grid-template-columns: 1fr;
+          gap: 1rem;
+        }
+
+        .espace-dashboard-image {
+          height: 170px;
+        }
+
+        .espace-dashboard-content {
+          padding: 1.25rem 1rem;
+        }
+
+        .slides-carousel-section {
+          padding-top: 3.5rem;
+          padding-bottom: 3.5rem;
+        }
+
+        .slides-carousel-container {
+          border-radius: 20px;
+        }
+
+        .slide-item {
+          height: 260px;
+        }
+
+        .contact-form {
+          padding: 1.5rem 1rem;
+        }
+
+        .contact-items {
+          gap: 1rem;
+        }
+
+        .contact-item {
+          padding: 0.75rem;
+          align-items: flex-start;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+          padding: 0.9rem 1rem;
+        }
+
         .footer-grid {
           grid-template-columns: 1fr;
+          gap: 2rem;
         }
+
         .footer-bottom {
           flex-direction: column;
           text-align: center;
         }
 
-        .nav-cta {
-          display: none;
+        .mobile-menu {
+          width: min(86vw, 320px);
+          padding: 5.5rem 10px 1.5rem;
+        }
+
+        .mobile-menu li {
+          margin-bottom: 0.85rem;
+        }
+
+        .mobile-menu a {
+          display: block;
+          padding: 0.85rem 0.9rem;
+          border-radius: 12px;
+          background: rgba(14, 165, 233, 0.06);
+        }
+      }
+
+      @media (max-width: 480px) {
+        .navbar {
+          padding: 0.75rem 10px;
+        }
+
+        .logo-img {
+          top: -28px;
+          height: 92px;
+        }
+
+        .hero {
+          padding-top: 6.5rem;
+        }
+
+        .hero h1 {
+          font-size: 1.9rem;
+        }
+
+        .hero-visual {
+          height: 280px;
+        }
+
+        .hero-badge {
+          width: 100%;
+        }
+
+        .section-title,
+        .about-content h2 {
+          font-size: 1.65rem;
+        }
+
+        .feature-showcase-item,
+        .contact-form,
+        .step-card,
+        .feature-card,
+        .benefit-card {
+          padding: 1.25rem 1rem;
+        }
+
+        .slide-item {
+          height: 220px;
+        }
+
+        .contact-item {
+          gap: 0.9rem;
         }
       }
 
@@ -2283,7 +2528,11 @@
         <a href="#contact" class="nav-cta"
           ><i class="fas fa-rocket"></i> Demander une démo</a
         >
-        <button class="mobile-menu-btn" onclick="toggleMenu()">
+        <button
+          class="mobile-menu-btn"
+          onclick="toggleMenu()"
+          aria-label="Ouvrir le menu mobile"
+        >
           <i class="fas fa-bars"></i>
         </button>
       </div>
@@ -2292,7 +2541,11 @@
     <!-- Mobile Menu -->
     <div class="mobile-overlay" onclick="toggleMenu()"></div>
     <div class="mobile-menu" id="mobileMenu">
-      <button class="close-menu" onclick="toggleMenu()">
+      <button
+        class="close-menu"
+        onclick="toggleMenu()"
+        aria-label="Fermer le menu mobile"
+      >
         <i class="fas fa-times"></i>
       </button>
       <ul>
@@ -2997,16 +3250,21 @@
             </div>
           </div>
           <div class="social-links">
-            <a href="#" class="social-link"
+            <a href="#" class="social-link" aria-label="Facebook"
               ><i class="fab fa-facebook-f"></i
             ></a>
-            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter"
+              ><i class="fab fa-twitter"></i
+            ></a>
             <a
               href="https://www.linkedin.com/company/aria-edu/?viewAsMember=true"
               class="social-link"
+              aria-label="LinkedIn"
               ><i class="fab fa-linkedin-in"></i
             ></a>
-            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
           </div>
         </div>
         <div class="glass-card contact-form reveal-right">
